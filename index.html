@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tu Nombre — Portafolio</title>
+  <meta name="description" content="Landing básica de presentación profesional: objetivo, tecnologías, proyectos y contacto.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" role="banner">
+    <div class="wrap">
+      <h1 class="site-title">Cespedes Aliaga Ruben Dario</h1>
+      <p class="site-role">EStudiante — <span class="pill">Jr</span></p>
+      <nav aria-label="Secciones del sitio">
+        <ul class="nav-list" role="list">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#tecnologias">Tecnologías</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section id="hero" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h2>¡Hola! Soy <span class="accent">Ruben Dario</span>.</h2>
+          <p class="lead">
+             Estudiante de Tecnologias de Información y Sitemas, busco mi primera oportunidad como
+            desarrollador front-end junior para crear interfaces accesibles y responsivas”.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#proyectos">Ver proyectos</a>
+            <button class="btn btn-secondary" id="themeToggle" aria-pressed="false" aria-label="Cambiar tema">Cambiar tema</button>
+          </div>
+        </div>
+        <figure class="avatar">
+          <img src="assets/foto.png" alt="Foto de perfil de Tu Nombre" width="320" height="320">
+          <figcaption class="sr-only">Yo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section">
+      <div class="wrap">
+        <h2>Sobre mí</h2>
+        <p>
+          Estudiante TI. 
+          Me motiva mi familia y el deseo de superación personal. 
+          Me interesa aprender más sobre desarrollo web y diseño de interfaces en el corto/mediano plazo
+         
+        </p>
+      </div>
+    </section>
+
+    <section id="tecnologias" class="section">
+      <div class="wrap">
+        <h2>Tecnologías de interés</h2>
+        <ul class="chips" role="list" aria-label="Tecnologías">
+          <li><span class="chip">HTML</span></li>
+          <li><span class="chip">CSS</span></li>
+          <li><span class="chip">JavaScript</span></li>
+          <li><span class="chip">Git</span></li>
+          <li><span class="chip">GitHub</span></li>
+          <li><span class="chip">Figma</span></li>
+          <li><span class="chip">Responsive</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <div class="wrap">
+        <h2>Proyectos destacados</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="card-body">
+              <h3>Proyecto 1</h3>
+              <p> Proyecto taller 3. Visivilazacion de algoritmos de recorrido de grafos con python.</p>
+              <p class="links">
+                <a href="#" target="_blank" rel="noopener">Demo</a> ·
+                <a href="#" target="_blank" rel="noopener">https://github.com/dessDario/Taller-3-ADA.git</a>
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3>Proyecto 2</h3>
+              <p>Craacion de perfil web.</p>
+              <p class="links">
+                <a href="#" target="_blank" rel="noopener">Demo</a> ·
+                <a href="#" target="_blank" rel="noopener">Repositorio</a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="intereses" class="section">
+      <div class="wrap">
+        <h2>Intereses / hobbies</h2>
+        <p>Me gustan los videojuegos.
+          Ver series de siencia ficción.</p>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="wrap">
+        <h2>Contacto</h2>
+        <ul class="contact" role="list">
+          <li><a id="emailLink" href="mailto:dessdario@email.com">dessdario@email.com</a> <button class="linklike" id="copyEmail">Copiar</button></li>
+          <li><a href="https://www.linkedin.com/in/dessdario" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/dessDario" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <small>© <span id="year"></span> Tu Nombre. Hecho con HTML, CSS y JS.</small>
+    </div>
+  </footer>
+</body>
+</html>
